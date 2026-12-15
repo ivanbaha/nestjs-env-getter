@@ -1,0 +1,109 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directories:
+      - "/"
+      - "/examples/nestjs-server"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "Europe/London"
+    open-pull-requests-limit: 5
+    versioning-strategy: "increase"
+    cooldown:
+      default-days: 5
+      semver-major-days: 14
+    commit-message:
+      prefix: "chore(deps)"
+    groups:
+      npm-minor-and-patch:
+        applies-to: "version-updates"
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
+      npm-security:
+        applies-to: "security-updates"
+        patterns:
+          - "*"
+    ignore:
+      # NestJS 12+ ships ESM-only; Jest runs in CommonJS mode and package targets NestJS >=9 / Node >=20.
+      - dependency-name: "@nestjs/*"
+        update-types:
+          - "version-update:semver-major"
+      # ts-jest 29.x requires typescript >=4.3 <7, so the ts-compiler alias must stay on TypeScript 6.
+      - dependency-name: "ts-compiler"
+        update-types:
+          - "version-update:semver-major"
+      # @nestjs/schedule 6.1.3 pins exact cron@4.4.0; newer cron creates duplicate CronTime type errors in tsc.
+      - dependency-name: "cron"
+        update-types:
+          - "version-update:semver-major"
+          - "version-update:semver-minor"
+          - "version-update:semver-patch"
+      # Keep Yarn resolutions within their compatible major lines (security updates still apply).
+      - dependency-name: "@babel/core"
+        update-types:
+          - "version-update:semver-major"
+      - dependency-name: "js-yaml"
+        update-types:
+          - "version-update:semver-major"
+      - dependency-name: "brace-expansion"
+        update-types:
+          - "version-update:semver-major"
+      - dependency-name: "browserslist"
+        update-types:
+          - "version-update:semver-major"
+      - dependency-name: "baseline-browser-mapping"
+        update-types:
+          - "version-update:semver-major"
+      - dependency-name: "handlebars"
+        update-types:
+          - "version-update:semver-major"
+      - dependency-name: "test-exclude"
+        update-types:
+          - "version-update:semver-major"
+      - dependency-name: "glob"
+        update-types:
+          - "version-update:semver-major"
+      - dependency-name: "minimatch"
+        update-types:
+          - "version-update:semver-major"
+      - dependency-name: "path-to-regexp"
+        update-types:
+          - "version-update:semver-major"
+      - dependency-name: "form-data"
+        update-types:
+          - "version-update:semver-major"
+      - dependency-name: "qs"
+        update-types:
+          - "version-update:semver-major"
+      - dependency-name: "picomatch"
+        update-types:
+          - "version-update:semver-major"
+      - dependency-name: "body-parser"
+        update-types:
+          - "version-update:semver-major"
+      - dependency-name: "proxy-addr"
+        update-types:
+          - "version-update:semver-major"
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "Europe/London"
+    open-pull-requests-limit: 3
+    cooldown:
+      default-days: 5
+    commit-message:
+      prefix: "ci(deps)"
+    groups:
+      github-actions:
+        applies-to: "version-updates"
+        patterns:
+          - "*"
