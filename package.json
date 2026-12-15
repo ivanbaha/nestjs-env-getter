@@ -36,29 +36,32 @@
         "node": ">=20"
     },
     "resolutions": {
-        "@babel/core": "7.29.7",
-        "js-yaml": "4.3.2",
-        "brace-expansion": "5.0.12",
-        "browserslist": "4.29.3",
-        "baseline-browser-mapping": "2.11.29",
-        "handlebars": "4.7.10"
+        "@babel/core": "7.29.17",
+        "js-yaml": "4.3.3",
+        "brace-expansion": "5.1.4",
+        "browserslist": "4.29.6",
+        "baseline-browser-mapping": "2.11.43",
+        "handlebars": "4.7.10",
+        "test-exclude": "8.0.0",
+        "glob": "14.0.9",
+        "minimatch": "11.0.12"
     },
     "peerDependencies": {
         "@nestjs/common": ">=9"
     },
     "dependencies": {},
     "devDependencies": {
-        "@nestjs/common": "11.2.7",
-        "@nestjs/core": "11.2.7",
-        "@nestjs/testing": "11.2.7",
+        "@nestjs/common": "11.2.12",
+        "@nestjs/core": "11.2.12",
+        "@nestjs/testing": "11.2.12",
         "@types/jest": "30.0.0",
-        "@types/node": "26.6.5",
-        "jest": "30.4.2",
-        "prettier": "3.9.6",
+        "@types/node": "26.6.12",
+        "jest": "30.5.2",
+        "prettier": "3.10.2",
         "reflect-metadata": "0.2.2",
         "rxjs": "7.8.2",
         "ts-compiler": "npm:typescript@6.0.3",
-        "ts-jest": "29.4.12",
+        "ts-jest": "29.4.15",
         "typescript": "7.0.2"
     }
 }
