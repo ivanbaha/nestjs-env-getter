@@ -670,10 +670,10 @@
   resolved "https://registry.yarnpkg.com/@lukeed/csprng/-/csprng-1.1.0.tgz#1e3e4bd05c1cc7a0b2ddbd8a03f39f6e4b5e6cfe"
   integrity sha512-Z7C/xXCiGWsg0KuKsHTKJxbWhpI3Vs5GwLfOean7MGyVFGqdRgBbAjOCh6u4bbjPc/8MJ2pZmK/0DLdCbivLDA==
 
-"@nestjs/common@11.2.12":
-  version "11.2.12"
-  resolved "https://registry.yarnpkg.com/@nestjs/common/-/common-11.2.12.tgz#3055cd5bcebe568648b4df71279a65e01c00c942"
-  integrity sha512-MEhkx87c5yx4hXo1Hm+Mt5CMdY/unJ9cYrcyWss6QyzRDcpiZ6WTTEG35nGM6Ib//YZ487Rdcp5oVYzCbz9/CQ==
+"@nestjs/common@11.2.14":
+  version "11.2.14"
+  resolved "https://registry.yarnpkg.com/@nestjs/common/-/common-11.2.14.tgz#f6f579aff96738221acc2c3572c52eceaaf9437f"
+  integrity sha512-bsj9gPWe0nPp4Pdl6wd0BA2WKY29cXQDUCnCyq0x8Rs/9xvlMhwu3wmqkluQxi/0OALmryBx6/zGq723athmPw==
   dependencies:
     uid "2.0.2"
     file-type "21.3.4"
@@ -681,10 +681,10 @@
     load-esm "1.0.3"
     tslib "2.8.1"
 
-"@nestjs/core@11.2.12":
-  version "11.2.12"
-  resolved "https://registry.yarnpkg.com/@nestjs/core/-/core-11.2.12.tgz#77a2ad94926f1639ee945c58f0b8706e7381a664"
-  integrity sha512-PEhw6Fn98YwxiCkeoDrdzSocagMHCm4ZklK4hv+bXECeK2lOzHdKXPDAHGjFNcFXYtZpAn0KXL4P+W1d8S2X5w==
+"@nestjs/core@11.2.14":
+  version "11.2.14"
+  resolved "https://registry.yarnpkg.com/@nestjs/core/-/core-11.2.14.tgz#7d78159254d17a004e405614a5eba14540ef26c3"
+  integrity sha512-C07x/JnzfRYCKodZQ1s5/UOlZ7Zdxhluha3CC/o/+MLPu/oDTZDIad6t34OjoGOc6Spt5tarDLEmckOtkBQzlw==
   dependencies:
     uid "2.0.2"
     fast-safe-stringify "2.1.1"
@@ -692,10 +692,10 @@
     path-to-regexp "8.4.2"
     tslib "2.8.1"
 
-"@nestjs/platform-express@11.2.12":
-  version "11.2.12"
-  resolved "https://registry.yarnpkg.com/@nestjs/platform-express/-/platform-express-11.2.12.tgz#2f3a8279cb1fbd8397311f9818171be7c3eac590"
-  integrity sha512-tszJtrWLoZ3oZoabbvY8TVoEi4YdYwU/w6yejd883nVZYBsgeOzIQqApom6+7/aprR5p1zfk0za3VyapS0epSg==
+"@nestjs/platform-express@11.2.14":
+  version "11.2.14"
+  resolved "https://registry.yarnpkg.com/@nestjs/platform-express/-/platform-express-11.2.14.tgz#454c681ddbcfc418839233b09d2db701d034e4a0"
+  integrity sha512-EtKgBq9qlbVbAM3WFPhiCd56Kk4DTrqx08OozuTkF5N/uVXhTF4bMyBlwbAkSbftkGq+B3bJ/slDXmzZljU8lw==
   dependencies:
     cors "2.8.6"
     express "5.2.1"
@@ -710,10 +710,10 @@
   dependencies:
     cron "4.4.0"
 
-"@nestjs/testing@11.2.12":
-  version "11.2.12"
-  resolved "https://registry.yarnpkg.com/@nestjs/testing/-/testing-11.2.12.tgz#669e646b8455c7d1051ebde4fbc084b565fab0bb"
-  integrity sha512-4vKx8v551Fl8RgC9YaVCwvQr5WU3mRsT0Q/F5RRdnbPEAuKSKDZAVHAbylYk7bKA1rIHBzIYycyYlZZDCIrA0A==
+"@nestjs/testing@11.2.14":
+  version "11.2.14"
+  resolved "https://registry.yarnpkg.com/@nestjs/testing/-/testing-11.2.14.tgz#febd64fab5ee1f2af5a389ced00771088cb83ea8"
+  integrity sha512-NJ3YWO/47WmbUV0LkWxZGslAUzQ4/UpjiJWAdAZowYUuMJXUyuYfaftRL1UW/Yu6AKPY3o90dnPfclKVxNFeMw==
   dependencies:
     tslib "2.8.1"
 
@@ -3004,10 +3004,10 @@ pkg-dir@^4.2.0:
   dependencies:
     find-up "^4.0.0"
 
-prettier@3.10.2:
-  version "3.10.2"
-  resolved "https://registry.yarnpkg.com/prettier/-/prettier-3.10.2.tgz#b5cecbafb490b54f749723ca735ee3407a5834c9"
-  integrity sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==
+prettier@3.10.3:
+  version "3.10.3"
+  resolved "https://registry.yarnpkg.com/prettier/-/prettier-3.10.3.tgz#8f1122175905f7538bb46dd98520d4c256a97431"
+  integrity sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==
 
 pretty-format@30.2.0, pretty-format@^30.0.0:
   version "30.2.0"
