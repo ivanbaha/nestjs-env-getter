@@ -51,9 +51,9 @@
     },
     "dependencies": {},
     "devDependencies": {
-        "@nestjs/common": "11.2.14",
-        "@nestjs/core": "11.2.14",
-        "@nestjs/testing": "11.2.14",
+        "@nestjs/common": "11.2.15",
+        "@nestjs/core": "11.2.15",
+        "@nestjs/testing": "11.2.15",
         "@types/jest": "30.0.0",
         "@types/node": "26.6.12",
         "jest": "30.5.2",
@@ -62,6 +62,6 @@
         "rxjs": "7.8.2",
         "ts-compiler": "npm:typescript@6.0.3",
         "ts-jest": "29.4.15",
-        "typescript": "7.0.2"
+        "typescript": "7.1.2"
     }
 }
